@@ -1,0 +1,26 @@
+{
+  "name": "motion-template",
+  "version": "1.0.0",
+  "description": "A vertical product video, from storyboard to tagged release.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "assets": "node scripts/assets.js",
+    "dev": "npm run assets && hyperframes preview",
+    "test": "node --test",
+    "check": "npm test && npm run assets && hyperframes check",
+    "draft": "node scripts/render.js draft",
+    "render": "node scripts/render.js master",
+    "tag": "node scripts/tag.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.3.2",
+    "@fontsource-variable/manrope": "5.3.2",
+    "gsap": "3.15.0",
+    "hyperframes": "0.10.46"
+  }
+}

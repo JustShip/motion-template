@@ -1,0 +1,9 @@
+node_modules/
+.hyperframes/
+assets/generated/
+renders/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
